@@ -1,9 +1,21 @@
-## Eastern Michigan University - IA645 Course Labs
+Satisfactory Dedicated Server Using Docker
+Student: Nikki Parrish
+Project Repository: https://github.com/coldfusionjp/satisfactory-server
 
-- This Repo will hold the lab information (but not directions or outcomes) for IA645 Course at Eastern Michigan University
+Project Overview: Demonstrates how to build and run a game server using Docker
 
-- acloudsecninja - Professor Weber
+Environment
 
-- Created and Maintained by - A Cloud Security Ninja LLC - 
+-Windows 10
+-Docker Desktop
+-WSL2
+-Ubuntu Linix
+-Git and Make
 
-- For Information contact us at @ (https://www.acloudsec.ninja/booking-calendar/free-15-minute-consultation)
+Learning Lessons:
+
+-Understand Dockerfiles
+-Using GitHub to obtain open-source projects
+-Building Docker Images
+-Running Docker containers using Ubuntu
+-Verifying server configuration logs
